@@ -1,5 +1,5 @@
-## 過去のリリース (Older Releases)
+## Older Releases
 http://canonical.rulez.jp/MIDITrailMod/
 
-## オリジナル
+## OSDN (closed)
 https://osdn.net/projects/miditrail/
